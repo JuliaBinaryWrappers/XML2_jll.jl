@@ -1,4 +1,4 @@
-version = "2.15.5"
+version = "2.15.6"
 format_version = "1.0"
 name = "XML2"
 julia_compat = "1.6"
@@ -11,11 +11,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:ef6a096cdddbe22aabd2d150735c3bd5845ba9fd"
+    treehash = "sha1:1e26ca2fa5c67dd706e1f7adb1adcaa713c016ed"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:0f1f8a3225530a19998003c8b90380a1bb6c54ed196caa9161fb786444ae387a"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.x86_64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:2efe454383b95997c66046b820b3f170c2d71de30221d670922fc08fdaf09a5a"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.x86_64-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -41,18 +41,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:46296b56f566198eb01dedb3cd1b325716c5fd12"
+    treehash = "sha1:a01c5d0e60e214b385c628e718c004566deeb4b8"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:b79f2ebb955cfeed0e7a84016d2985650da54c5dc791463f34a0fd03d0361f1f"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.x86_64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:93000260768d225c36326df5af6bc3402f369b7b946109457e2867dc248d3c2e"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.x86_64-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:510e06feec59414681dc9f34dce4f3199f5fac28"
+    treehash = "sha1:fac6d5805676cc6c3bd1697711e8fb286e6e7dc5"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:7145dde5c2d6e6fa16a74d80a83248981ef72bbed1d0e6454f58e5d66e206e53"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.x86_64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:6aeb2878222bc2daed6e197cc8f971ba9a2c4d8eaf315772508e2f3b2b1fe069"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.x86_64-linux-gnu.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -75,11 +75,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:28ffe62c5bf2f7f622199379bed46607b57a2ebf"
+    treehash = "sha1:2fd79c958e6894bf27e64ea7d7f1c411ef843b99"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:59f304d3158a86c3a7646d470640b5dded2c299177a46969e671ed2e92164f1e"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.i686-linux-gnu.tar.gz"
+        tarball_hash = "sha256:e2c29dda91c9090cd536a738646ed43ebff96c3fa4641383b6c2d08f0d989a3d"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.i686-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -105,18 +105,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:84b85c9cdce6ed574b22c6e205b7a4de4d6b2e0e"
+    treehash = "sha1:4aa22638171491400c728da9e95b1bd4696a413a"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:0ebf10e9f639cedeccd664ecf277ed7f5b71b57c37e8cd5865cafb36cdb4dcf2"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.i686-linux-gnu.tar.gz"
+        tarball_hash = "sha256:0b6d496b98f48c3b7a45e4f2c17f54b2c87fa56bea4fd05abfa667b0bb2952fd"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.i686-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:f29202b0e7aa7e749500cb4b31d3fa41f723b86e"
+    treehash = "sha1:c7afa1346e50627ce6f7a06d41451a302e4d9b37"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:56c73f5ad784537e80806ec42951f640fc7ee320ac0d5b8c04280bbbec527e49"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.i686-linux-gnu.tar.gz"
+        tarball_hash = "sha256:90589b87385dccc652327e1ceed32f71814006430d8997c4582152f2ba208f03"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.i686-linux-gnu.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -139,11 +139,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:6fba55ba57c87b609c8dbec1949ab3e3c550de7f"
+    treehash = "sha1:9dcb795b836ef7ae348ce4bf89c24164af144a1c"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:44926695f58ef643c60015dad6a2747ac1f8d2d924ce343c53ccaf9f79fccc8f"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.aarch64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:78faa50f92dc85fd392ee8b0e44978900a0a481b9e28debed89c0da3c43a4010"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.aarch64-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -169,18 +169,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:0fdf34c2524a3910c70378da15fbd9ad5507a7e9"
+    treehash = "sha1:c27838ef7fa4964cc6efb3b600430d4995176ca2"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:d1015a3e0db201a9f6ac2a9569d9e482c73e47eadef7a1ef562a2f806b9ed120"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.aarch64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:6842fb58392873089c136d8ccceff631dbf5a23be177240f271e8a8c9196297b"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.aarch64-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:aa5b0a868fb3ba0375c1eb583ff3b655da74fff4"
+    treehash = "sha1:48fa3645d4f02b0b9a64fc685cff9fa6e896eee0"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:171334bceeff880f3bfe5609cfdd51b16c1c0818f49d59ab270c1ae645c3e88a"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.aarch64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:93d5ab45fdaf391c297ef9faac76e1f436c2e856171309d269ef07b83dab2555"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.aarch64-linux-gnu.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -203,11 +203,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:de14219371ee4ff2b2146942c00475f558c8bbff"
+    treehash = "sha1:78002d54d4dc0c41eb50c45833d4d6f32b8785dc"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:f2244391995f32dcf4c79068ddc5db08f439274c2f15b22762f66bd972e7e1d3"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.armv6l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:fc1ecaf91218296f5eb70363efed489b82397af6b920c9d6c0549080795b20a7"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.armv6l-linux-gnueabihf.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -233,18 +233,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:63698b091afad217edfeeff0d1d0b90ee9561073"
+    treehash = "sha1:c77ac57c44dbc3a50db59cd242c1bfafb67c7fab"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:71b26f33ab358a0bead205c8a01fc63b1ea726d551545e3aa41462f41edc18db"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.armv6l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:54d63f8b803867e11b105d48b86fe8b8e89cdcf2df1428c000d6beff4c568de1"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.armv6l-linux-gnueabihf.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:8e7dc7473a2e2c02220caf8f2c94524b1b37dc78"
+    treehash = "sha1:810e37e4835fd62bd62b0296a6f2f4f23fcf0d5a"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:d0fb353269784361218e7ce8b54c2529912ba2020c2d88afd05a0e609b30da83"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.armv6l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:51b1effacdf3cf8aaca185c4be50efb32fee7ccad95dc5fc41824e9da228cdef"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.armv6l-linux-gnueabihf.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -267,11 +267,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:1367b8e14269ba6bf8eae60f6607cc587085d520"
+    treehash = "sha1:e481f11e6560f76d26b137fbc44e32ecc7d1d767"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:a248e587037e9f3a9f3a475c977d9260c1c521982a0432dc575aab165522ac2c"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.armv7l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:383b7cde76ba0f879a2555dbc5557b5bf91f3c1646dd9f81dfa3c2321dd93951"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.armv7l-linux-gnueabihf.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -297,18 +297,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:da32fdd98280ac974ef4bb1393f1a5a7b51c3a31"
+    treehash = "sha1:b1f76d06210cc264a5422c8d6d14bf6db0d4fd09"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:aafbc18e0c0fb1fdc11c15e8ea77562c05154f62f9f93bea2c4cb09095c9cdb1"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.armv7l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:f4d02cefd7b707e22c1677af7419688eeae686c529af2e98fbd06190babcc3e2"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.armv7l-linux-gnueabihf.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:3d8ec077ac5f8af1e14002c0ff4ce3156498a247"
+    treehash = "sha1:ae35118f9b2c8a7de84b4ba6130dc943a0bdc97f"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:0186754414b37c6b5d384fbe31b530eb6d2d4adda68859869b1988168ff2e1e1"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.armv7l-linux-gnueabihf.tar.gz"
+        tarball_hash = "sha256:e7e671fdcb8cde138bf5303a824e29f9a28e84721f6adc229a8f3e53e65e5b6e"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.armv7l-linux-gnueabihf.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -331,11 +331,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:401a51adbbd0c182bdd29efc7658348d7e578a41"
+    treehash = "sha1:874ae10f3c2a11b1a065d20fd624d42904c4535b"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:c4e13b361b7efa6a9b2c6899b58d5f0dff505c0fba1b6c4f40d02ef345d17502"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.powerpc64le-linux-gnu.tar.gz"
+        tarball_hash = "sha256:4f9bf1a28485e0466d28968963c72b1d556faf750a2477c2c967a993c2a10e46"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.powerpc64le-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -361,18 +361,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:0777ea4a85a612d40849c660fa36971ac3cdf5f0"
+    treehash = "sha1:fad7496b362bb30c0951dfc38a310c11b6b298cb"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:ff15021e655f053da3988a319a7113ce70b88e96a53943ea09d590680abe87a3"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.powerpc64le-linux-gnu.tar.gz"
+        tarball_hash = "sha256:1a45e45ad11e73372cd6d314686b8a9e52bcc9b8ed6202e3abd4c3198112094b"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.powerpc64le-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:348030494a044ef1c8a2c909b5c4a1a45efaa7cd"
+    treehash = "sha1:99ac1bd32c2c5d6b351330db6b13ad350fc8401c"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:109123f964db9c87c49181f00706d934243bdc52082e524f5e2c7ece16efd5d0"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.powerpc64le-linux-gnu.tar.gz"
+        tarball_hash = "sha256:08bf5e8fd97a9dcf6cb66855a5e17e15fe86932c3ef953294e1ca8bc5163ef93"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.powerpc64le-linux-gnu.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -395,11 +395,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:1685e29be2e909a464803a6edecd59d3c661831e"
+    treehash = "sha1:452cf619da0b7e347f1ef5952150c74eee382ff5"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:b2d5bda9f63b845218268f041209d44215c58a67c8ec1ee023ad7f336d3b90be"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.riscv64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:89308b2870d31f6bf064e9d70e1269957ca439f0b2527659a5e456864d5054ca"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.riscv64-linux-gnu.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -425,18 +425,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:5242d7a2fc066f734c287a545d15babdba9d38c3"
+    treehash = "sha1:42fb297e2606f6240ee660dfd5be30db1dcdc796"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:d13e2962d088f1ddb5eeebd06648a98e2b47df1a7a0a20157a229f83fdf86e6d"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.riscv64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:5e528fc745d17895e3a34c55c47500ec459518a30e0e277dc9ea3c812068e4de"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.riscv64-linux-gnu.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:fce9d5fd6626c15a54702c9053aee7fac5182dbc"
+    treehash = "sha1:be8e19738e613567c65abd2421746df1fecb8022"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:6a9971de9b1f5f0ef420d62f0aa5de270266b3254abf145f51404fe2aae3eff3"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.riscv64-linux-gnu.tar.gz"
+        tarball_hash = "sha256:adce1a99d6b8dc46e79c7e391f06a06807309e1154c4788126bf080d94039d45"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.riscv64-linux-gnu.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -459,11 +459,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:0797f27e3080df5299fe831a19d377982d2b3790"
+    treehash = "sha1:f7b1ebc2906be007a34da6cd0ec913c7245fcaca"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:2662328700f76770884da860c65d310f21c20d8c131ab22a440f37610ccca2ad"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.x86_64-linux-musl.tar.gz"
+        tarball_hash = "sha256:33407fa12c8f43d767f0658ae07c0591aac89811d73885e472863c9a08b96314"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.x86_64-linux-musl.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -489,18 +489,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:be45fce7b66b13c42e3255306a99d6625ef16543"
+    treehash = "sha1:ef63f3ac83e54b2c5874ea411d5d972efb1fe045"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:680383a6bd9683d5eecfdc35d518dcc5b306a2e50940da2cc86f399e91372f10"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.x86_64-linux-musl.tar.gz"
+        tarball_hash = "sha256:1d60378d53e140c05231e076757496610e05acdffc0174cf271facc091a6a67e"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.x86_64-linux-musl.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:2ab978d75dd72b684f83fcb3fa4a678e53a6fab7"
+    treehash = "sha1:a827a455a61d3fa81e254321a96b933c19ceb215"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:330cf55046593cb5724306800a214a8f8a83ce02388b7d520b9c829acb34372a"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.x86_64-linux-musl.tar.gz"
+        tarball_hash = "sha256:dba43c3d4bb4b853843577b530cec2ba070d948697ac324363a7915e7e4989f4"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.x86_64-linux-musl.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -523,11 +523,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:35046f1cbb11e93872be6d196e9e3e05469a7062"
+    treehash = "sha1:0b45a2bc178cc25c3ea621f7d54414d6f8651bef"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:a6aeeacbdbcbc7fa2532192eb60339cc2cfae8c533e28acaaa85c0112e891e19"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.i686-linux-musl.tar.gz"
+        tarball_hash = "sha256:fb725a6468bf5d344b5f77730b974d3b04099a0dda9ad4b8956c479be1871796"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.i686-linux-musl.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -553,18 +553,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:b03a2863a67b603339b529a13b55f1c542335870"
+    treehash = "sha1:dbb4d18b2c69104b417c6de978bf0550a727e5c4"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:eaab90c0b57057a6aab4548bf51e1b4e16923c120317322d746aab658d1dafd7"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.i686-linux-musl.tar.gz"
+        tarball_hash = "sha256:0d95f374df386c9f7fe035481491598e629499229ce8ea92c83be06e5b821996"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.i686-linux-musl.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:eb111c2abc2d7267e4110af1015b5b5c35579ab5"
+    treehash = "sha1:2f80355da221aa43fd9a5e88513556d84ea5a954"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:e6f1d8a55e5bbf27802196d127115a1bd27d611d379be7f2ef98cfad862c2b4d"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.i686-linux-musl.tar.gz"
+        tarball_hash = "sha256:c5448c437945b0ef82548fd6f0511d42278ce504eb821bc99b1ca15fe1ad8753"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.i686-linux-musl.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -587,11 +587,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:d44517417a1bdfbdbecaa0cc7ea45cb645a497f1"
+    treehash = "sha1:7050b0be684d6b67cc5513ea5f753b9ae79dbca1"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:4947275761e73d73e562e40e5e8e41aa3b2827d4127f2c4889daec087a4315f3"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.aarch64-linux-musl.tar.gz"
+        tarball_hash = "sha256:0f6587adc3f28385eb35e56b980ab0b432e790f04f2fb271aab3d7fbf6c2a0f8"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.aarch64-linux-musl.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -617,18 +617,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:fafdd98b923ea481febabb42e494e6ddb434420e"
+    treehash = "sha1:23c1528bb480c8ec6540bd8faef0d557417b97fd"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:8df65bf88500709c92ae1bbb44b935c27e5574a05737b63f1bc1af2c2e0e922a"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.aarch64-linux-musl.tar.gz"
+        tarball_hash = "sha256:d330358d7f23d1f85623997059c7e3fcccc924dfe8ed2342a587798d18ea291d"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.aarch64-linux-musl.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:131667d3326e8e1e2c7b7fcf48a8ffb7b066de05"
+    treehash = "sha1:ab0cff15182719c2ec425d3dc2dbb1bd1d3c838d"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:234a871b64557d749bc6182df4234ceb2113d9668cf0d9dc60b480d0281fc7a1"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.aarch64-linux-musl.tar.gz"
+        tarball_hash = "sha256:d41e8612ea2d7216692939c9947f6abf7834f07a19c4597c455a6aaa1c470bd5"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.aarch64-linux-musl.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -651,11 +651,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:fb376268db451799e8eb8d592cde8e50bab3af62"
+    treehash = "sha1:668a763022fd8700193cac9af6f0b4da8bb66e53"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:6ee8d15692115542828a73d5c3c5ca18d29a6efbead005aa27e6960b1a10919f"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.armv6l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:33a588595c66636ca2f8bb4a5fcf6f1328e55583c290cbc8e9cf6c3febba2bcd"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.armv6l-linux-musleabihf.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -681,18 +681,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:196c513e1094a463ad9aec7254c8eebfa9d3d21c"
+    treehash = "sha1:f61d4fa0fe1e1dfc0fe7df4e102ca422ae10d2c3"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:7e6dbb89af92fd432341d8aaf57c1582b94fbc809bf4fe30782e1ca51274d45d"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.armv6l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:f819f1466e5a5d76eda76b0f8bed04d5bdd27c832c145f488858f613940f6b16"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.armv6l-linux-musleabihf.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:d899157e444e1428e2d4eda59fdb165f36ee2a7a"
+    treehash = "sha1:fed1cb375fe6c2c573b23eace98a2ef93eb33423"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:59e80ea29f66d317f4710f4ed85b61f6b578c97659e5b18109b6914f55eff164"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.armv6l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:5c2cfe13827758fd85ac08a17b85df65bf4a82b51ab680159a714d5aa92fc816"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.armv6l-linux-musleabihf.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -715,11 +715,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:fe15a4157ac39c3d01327dce026d552c3ecc07bc"
+    treehash = "sha1:b786b138a1357c482cd23865ea004ec9d71c4d5a"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:a9a8cd4f515a7d83b5ab728fdd648cd2b028030c1b932610f769cc7330f1a537"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.armv7l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:1d1fff9a21b0be0f5ca790acb1b49857b4ab2f45172ef0bd0c75f7280b8a918f"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.armv7l-linux-musleabihf.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -745,18 +745,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:38dd2ab4fccb11dfa5f9014d1df53196688f122a"
+    treehash = "sha1:2d44e6f6ef02e7bffb54b345eca2a719bb43d87c"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:b63cd36dfd23f27a668ddd1b3748f6be0e5a4178bbdf5120ee472ad57af7187b"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.armv7l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:f98e05bb1a8de91ebc172bb4b06a12acfca20e1a599992f88f3d89d5ed7ac550"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.armv7l-linux-musleabihf.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:7404eaa4a2ab860d964fab965b0ed7760078675e"
+    treehash = "sha1:42b4240fa96e878edd8a4d1d385bbe618cebfa63"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:8a7a16918f10abcb4d0420c8ae2580a421feb8698f68f7d176943c83a0ebc99f"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.armv7l-linux-musleabihf.tar.gz"
+        tarball_hash = "sha256:fddb1a01f01cac0a38a2c003a9db9bad671b4039488be0802385b2e686eac7ae"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.armv7l-linux-musleabihf.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -779,11 +779,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:35f68fae8719db1040c056b05c94f08b1b0514c4"
+    treehash = "sha1:6245f30f3e7eb94b20e705ca86ff2233af48cb91"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:0fc5c739d50beb9471be29930e2dc33ce04f09fa589f67057c28495518cd849e"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.x86_64-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:61072eb15463b06a3b9ae7f60a7ec6ee40444913b4ae39b28582873618e84081"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.x86_64-w64-mingw32.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -809,18 +809,18 @@ src_version = "2.15.4"
     deps = ["Libiconv_jll.libiconv", "Zlib_jll.libz"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:aaece3e3fdc99123bd96b4ccd4e1860d0273ceb2"
+    treehash = "sha1:fec67f31128d02dbaeffc43d6cf1bac8e0d35e6a"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:281060ba28b53b90b87ee8082bad7d319fbdc8f8223b807a5be57d2acc53ec98"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.x86_64-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:10c286e26f698396439cdbb86ef762e0f2dff1d2f9177390fa9967b80e7eea2a"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.x86_64-w64-mingw32.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:93cf60e9eb33b78a3c328092c68fa6faa86fad1e"
+    treehash = "sha1:b25fce5315552534c61f5fe23a8d74ea4b6f295d"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:d5974a8170d4924afad774aff7fdfd9722bc8a50edb373e3f9d0e58a6ea57e8a"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.x86_64-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:0a080147770c296ed32444272f58582e9d67dc70f3cd0a351a0f55ec18d78310"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.x86_64-w64-mingw32.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -843,11 +843,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:6ccc78e2e0202d84e5b085a7878175b8917953c1"
+    treehash = "sha1:21db40514ed1dec35044826f34e5c49eb239fdfb"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:729f7a09d4df016263e37db3dda1dbafda40b57a83c0fb02631d3ef659b609b1"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.i686-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:935cb8b97d584181db264ef3bb9067313450d72320d5d2ba6e429b4434d938fd"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.i686-w64-mingw32.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -873,18 +873,18 @@ src_version = "2.15.4"
     deps = ["Libiconv_jll.libiconv", "Zlib_jll.libz"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:d3ee4b3b2a4731bf23054e0a69d6e6ff3766febf"
+    treehash = "sha1:24f322ea755df4739fb32b5c7e8147c5f051ac4e"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:ccd12d831e8bc2f7f7205ef94aa3eb3eb0499dab16d35a0f196dc247e33cbb40"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.i686-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:c0fce33a91d201c8d1353a603a7688160988d567e3164bbc947fee4f0043d253"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.i686-w64-mingw32.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:0c2aaed48fdd40160998dec428ecd59ec096fdf0"
+    treehash = "sha1:93ba97d0e371c3e05c3b5bd965f9480d8c1cb74f"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:5b5739d1ecb2f58f85ab0e42e77034805808036dc6172fd04fa75d57a240a142"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.i686-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:57dfd1f8eaba609b7bc55128dadf1f7fff13f4c27b3e59037617a7d753e57f95"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.i686-w64-mingw32.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -907,11 +907,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:a1eafe1bf7d1f1c7eb135e864e1406cb08274043"
+    treehash = "sha1:dad33306a44168693a2799000775a742a71b6ab9"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:893002cc57fd34147ae41561b60c9976d725d3f668d456fec8197a4d73b688db"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.x86_64-apple-darwin20.tar.gz"
+        tarball_hash = "sha256:24776bab2281bedad420f52a054e4241498b9840ab959d1516f8ded360eadeaa"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.x86_64-apple-darwin20.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -937,18 +937,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:a74abf1dcdb88bbcebb4b211b0ca440ce667c847"
+    treehash = "sha1:cdfaaf61f8f3612d59c08e15fa5db91eeab4fefa"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:fea4a2aba59c02a4c908d888e5851f922252722d7b760107aff1d72fb4f1919e"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.x86_64-apple-darwin20.tar.gz"
+        tarball_hash = "sha256:f8cdc579fbdb7a43f992d85adaaace6f9ac4eb8051ecfb5fd062f5241a89094e"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.x86_64-apple-darwin20.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:8bfc6f266976afd65a046ad1ccd7eeb95eb1172c"
+    treehash = "sha1:97c616aad43276b55cb3ee6360383e26237abf9f"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:c349d7b2ff0b3572372bf2bcc94c7e668179469999574b59b0c7a876f9f8302d"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.x86_64-apple-darwin20.tar.gz"
+        tarball_hash = "sha256:28b235fa9f10bc6e20a291a9cfe10bdf369ed4f49b024bc993fc5145072dc6fa"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.x86_64-apple-darwin20.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -971,11 +971,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:9d4868495d1b921d3252d86d1bd53fb592ad2f00"
+    treehash = "sha1:4957d56bb945ed8cece5e3f131a6cd7370c376e7"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:66e8bf68bb1ee7841a681535c5454e3531b16ace72ebcb2a96b17557e92f0252"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.aarch64-apple-darwin20.tar.gz"
+        tarball_hash = "sha256:4502461640ef3050e89fa6e474b11b5db59f47891f2b2dd73d8985b9cafa49a5"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.aarch64-apple-darwin20.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -1001,18 +1001,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:c1481be5601a6166e6a9c6239df4c8d9cd4ce86a"
+    treehash = "sha1:8c03de9f7864c77f3ca28c902f8172053e6eee78"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:84f16454329981322313eb941361e63ccb7767e9b3bdc3baf328de1c4cb41f9e"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.aarch64-apple-darwin20.tar.gz"
+        tarball_hash = "sha256:113a0defa1444845bbc437d79966ff38be64829ee34636cc90673a6484cf3ede"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.aarch64-apple-darwin20.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:43a07b68a1f7dde9687e57cc78ba5b707a3ce86f"
+    treehash = "sha1:7eebbdc9879b2df6e7c2d410a37ec2076ec98ba0"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:595f8a1013137938bcbbe55768ba93e5c3cb15cbfd03b5d1c70526cfb6db35a0"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.aarch64-apple-darwin20.tar.gz"
+        tarball_hash = "sha256:d3c07f4ef2b25017fa19ad2ed6f098e59e8544a6ae0e9db028c7ae23d74734ab"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.aarch64-apple-darwin20.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -1035,11 +1035,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:1053590614f515bfa9c6311c4a01c18c7115bdc5"
+    treehash = "sha1:d10c5f167959af389b9f25569280a32d7ae0023e"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:f9ad22a03ebf01931a1dfeb71148f9dc2dc9b4f65b95d54cd7fdb5a782ee316d"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.x86_64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:bac4d3eac71146b7863f7ebd6a3768aaa410eed951465682fc2b8ec9fbc89e4f"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.x86_64-unknown-freebsd14.1.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -1065,18 +1065,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:96975cdf430c0159c3371b47b284ddd30b6d98f4"
+    treehash = "sha1:d03d75439b813e1aee02438c2ed53594eaf1e607"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:eb0a002c3f372964cbe8eb53f478adba4def1d254305e839ff7ddbe362853649"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.x86_64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:6ab5574f4d3787296ef4ef281a9c294c3d2f8dd14334a90a66ee1bd70aae7d92"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.x86_64-unknown-freebsd14.1.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:35695840f521b66cd62e72fb3fc0f11dcc55adf5"
+    treehash = "sha1:dfbc9a1f3f35864cd5b2c414a81faf056f011aab"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:ce55d98cb40b527515d0501e18e435b98c2f206f53de4337591073167da64dc1"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.x86_64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:3e2c4a004f5d0388c603829d6301eeb737ead68d0e4cc3a4f4a4d2e12be0ab69"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.x86_64-unknown-freebsd14.1.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
@@ -1099,11 +1099,11 @@ lazy = "false"
 src_version = "2.15.4"
 
     [builds.artifact]
-    treehash = "sha1:cf56dc755d8e1aec249afb277c8f1f55fa108e52"
+    treehash = "sha1:63122302e386e6ca057c51be96e0ba2be516bdf3"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:bbf0f9a3bb9f34f9a2636d9e56b8467618e61a9b96496d6bd52cf8f38a59d1ba"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2.v2.15.5.aarch64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:1ff21475e0d9a57644a081e1eb48c3235410ac7516d93c43ea35613033f2b4df"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.aarch64-unknown-freebsd14.1.tar.gz"
 
     [[builds.licenses]]
     filename = "Copyright"
@@ -1129,18 +1129,18 @@ src_version = "2.15.4"
     deps = ["Zlib_jll.libz", "Libiconv_jll.libiconv"]
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:275842a95b1a2eb72b033cf64f593cb45a59d1a1"
+    treehash = "sha1:d7370e194dff90b06583746c122153ebaa8e02c3"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:ee91526122833c151d5ad45b0ab204a850e88873bc685014596a881660e68ae1"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-extract_log.v2.15.5.aarch64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:e631e09a235c1e4efcc5962eb90c3a1c6a3f370fcb300100a0b5d9c70883606f"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.aarch64-unknown-freebsd14.1.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:6b87e1d336e4d68ee71529c8bbc509382edea57e"
+    treehash = "sha1:6db28c1297a0a395c57027caf2c6ce5a9e6d93f6"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:26813476adec02c832f2e65cc6e5c2a0fe083b8c86c636b34e251709af1d0db8"
-        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.5/XML2-build_log.v2.15.5.aarch64-unknown-freebsd14.1.tar.gz"
+        tarball_hash = "sha256:70206af4c79e502886bb95c5000c6160570613f0fc798c53c75c182d7518ec9d"
+        url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.aarch64-unknown-freebsd14.1.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:8b55777ebf100548cb245a24b882a0a2900f7f3c"
