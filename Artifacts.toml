@@ -5,26 +5,26 @@ os = "macos"
 os_version = "20.0.0"
 
     [[XML2.download]]
-    sha256 = "4502461640ef3050e89fa6e474b11b5db59f47891f2b2dd73d8985b9cafa49a5"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.aarch64-apple-darwin20.tar.gz"
+    sha256 = "fbf77252c7dc546083c9b2d60287111bc94b0982fc7843f2f4a77b68e368854e"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.aarch64-apple-darwin20.tar.gz"
 [[XML2]]
 arch = "aarch64"
-git-tree-sha1 = "9dcb795b836ef7ae348ce4bf89c24164af144a1c"
+git-tree-sha1 = "7c7a2f1d736b909b28a0bbe213a1054a56c6b1fb"
 libc = "glibc"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "78faa50f92dc85fd392ee8b0e44978900a0a481b9e28debed89c0da3c43a4010"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.aarch64-linux-gnu.tar.gz"
+    sha256 = "00801dde2fc35a9de52dc07eb4d31bca521551f4e2768fe83032bc9c5807f944"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.aarch64-linux-gnu.tar.gz"
 [[XML2]]
 arch = "aarch64"
-git-tree-sha1 = "7050b0be684d6b67cc5513ea5f753b9ae79dbca1"
+git-tree-sha1 = "29ddf01ab765533c2990ef39c51d9aa90347afc6"
 libc = "musl"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "0f6587adc3f28385eb35e56b980ab0b432e790f04f2fb271aab3d7fbf6c2a0f8"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.aarch64-linux-musl.tar.gz"
+    sha256 = "bb1dccafea417e292b8492b04a86034806582b3356e8b34e8695f4a01f96758c"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.aarch64-linux-musl.tar.gz"
 [[XML2]]
 arch = "aarch64"
 git-tree-sha1 = "63122302e386e6ca057c51be96e0ba2be516bdf3"
@@ -32,120 +32,120 @@ os = "freebsd"
 os_version = "14.1.0"
 
     [[XML2.download]]
-    sha256 = "1ff21475e0d9a57644a081e1eb48c3235410ac7516d93c43ea35613033f2b4df"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "8aa6cbbbb8b3cb6873e9df251dada4fd9a2b6c32e1584d1bb3bf7f77cd1dc453"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.aarch64-unknown-freebsd14.1.tar.gz"
 [[XML2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "78002d54d4dc0c41eb50c45833d4d6f32b8785dc"
+git-tree-sha1 = "752c55a70beb09c33e8a512261e5a3bbacd4885d"
 libc = "glibc"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "fc1ecaf91218296f5eb70363efed489b82397af6b920c9d6c0549080795b20a7"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "2ceb2f05e2cffd203f12098d0511f8e924ba864f413da240568e84beec3efe13"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.armv6l-linux-gnueabihf.tar.gz"
 [[XML2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "668a763022fd8700193cac9af6f0b4da8bb66e53"
+git-tree-sha1 = "66a5d7a29f0f4aaa3e50f2608f47ccea02940d0e"
 libc = "musl"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "33a588595c66636ca2f8bb4a5fcf6f1328e55583c290cbc8e9cf6c3febba2bcd"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "80cab085fa789a384956b5764e33e05aa958219839c81b1eba7cac5534fb0082"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.armv6l-linux-musleabihf.tar.gz"
 [[XML2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "e481f11e6560f76d26b137fbc44e32ecc7d1d767"
+git-tree-sha1 = "3653c90ecf5c8253da17e31456988a8c73fd84b1"
 libc = "glibc"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "383b7cde76ba0f879a2555dbc5557b5bf91f3c1646dd9f81dfa3c2321dd93951"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "c8e0d85ac5998076438904c561ae40682c8d23eaddf31a48aaa88f08cb47873a"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.armv7l-linux-gnueabihf.tar.gz"
 [[XML2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "b786b138a1357c482cd23865ea004ec9d71c4d5a"
+git-tree-sha1 = "884062da50e850850a7e067c1f2ddcd28af7a4d0"
 libc = "musl"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "1d1fff9a21b0be0f5ca790acb1b49857b4ab2f45172ef0bd0c75f7280b8a918f"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "1eda1062ef8a54553437b46c8c56ce985bdda54c600f71893e0bc918656704fc"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.armv7l-linux-musleabihf.tar.gz"
 [[XML2]]
 arch = "i686"
-git-tree-sha1 = "2fd79c958e6894bf27e64ea7d7f1c411ef843b99"
+git-tree-sha1 = "eeb5bc70144897d89a41ccae12cf17594fd812e7"
 libc = "glibc"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "e2c29dda91c9090cd536a738646ed43ebff96c3fa4641383b6c2d08f0d989a3d"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.i686-linux-gnu.tar.gz"
+    sha256 = "302d8e62bfc71899836e60f35fb769ed5709c615b35a575428bb9afa508da92d"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.i686-linux-gnu.tar.gz"
 [[XML2]]
 arch = "i686"
-git-tree-sha1 = "0b45a2bc178cc25c3ea621f7d54414d6f8651bef"
+git-tree-sha1 = "67d279180d3120d95e1beb9a93fb0168e45cccff"
 libc = "musl"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "fb725a6468bf5d344b5f77730b974d3b04099a0dda9ad4b8956c479be1871796"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.i686-linux-musl.tar.gz"
+    sha256 = "5d57aceb6059716e363adbd06f8b92b040f5b018285bc0685a30aff3ac1f8587"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.i686-linux-musl.tar.gz"
 [[XML2]]
 arch = "i686"
-git-tree-sha1 = "21db40514ed1dec35044826f34e5c49eb239fdfb"
+git-tree-sha1 = "4feb7b53f8630e02fa79b1bbce0bd6d58e4273b1"
 libc = "msvcrt"
 os = "windows"
 
     [[XML2.download]]
-    sha256 = "935cb8b97d584181db264ef3bb9067313450d72320d5d2ba6e429b4434d938fd"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.i686-w64-mingw32.tar.gz"
+    sha256 = "62bd60279ebcff9139eb541e03aa18f7a79465c6a8dfdc4855cb11ba1856bcc5"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.i686-w64-mingw32.tar.gz"
 [[XML2]]
 arch = "powerpc64le"
-git-tree-sha1 = "874ae10f3c2a11b1a065d20fd624d42904c4535b"
+git-tree-sha1 = "18f9d7410b86ce482472199ef0c54bd1324ba78a"
 libc = "glibc"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "4f9bf1a28485e0466d28968963c72b1d556faf750a2477c2c967a993c2a10e46"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "2416df97fdf76d2d039e5d7e8a32f71f2f696370a3b63a13ce585a32032ce122"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.powerpc64le-linux-gnu.tar.gz"
 [[XML2]]
 arch = "riscv64"
-git-tree-sha1 = "452cf619da0b7e347f1ef5952150c74eee382ff5"
+git-tree-sha1 = "6de08aec09fbad06cb07f6eebe7016b6023603e2"
 libc = "glibc"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "89308b2870d31f6bf064e9d70e1269957ca439f0b2527659a5e456864d5054ca"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.riscv64-linux-gnu.tar.gz"
+    sha256 = "cabee02ad5f09ed490be2ea2fa428a0c729cb47b4f40ae8c779500ae19742f4d"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.riscv64-linux-gnu.tar.gz"
 [[XML2]]
 arch = "x86_64"
-git-tree-sha1 = "dad33306a44168693a2799000775a742a71b6ab9"
+git-tree-sha1 = "b107e7a4d0f1aaf8c9e6ef7d8e501ce61f385916"
 os = "macos"
-os_version = "20.0.0"
+os_version = "14.0.0"
 
     [[XML2.download]]
-    sha256 = "24776bab2281bedad420f52a054e4241498b9840ab959d1516f8ded360eadeaa"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.x86_64-apple-darwin20.tar.gz"
+    sha256 = "2b5310419f64656b83aef955396c6f4d112fd953d185c9d227229ecef5490c5a"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.x86_64-apple-darwin14.tar.gz"
 [[XML2]]
 arch = "x86_64"
-git-tree-sha1 = "1e26ca2fa5c67dd706e1f7adb1adcaa713c016ed"
+git-tree-sha1 = "796bfc81b63d6fa87cc1dc87d4042e9f1bce4d01"
 libc = "glibc"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "2efe454383b95997c66046b820b3f170c2d71de30221d670922fc08fdaf09a5a"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.x86_64-linux-gnu.tar.gz"
+    sha256 = "2bad61d049b76c9e98bc09e0a7df97ce5981881a98d704f6042ab40b96762bad"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.x86_64-linux-gnu.tar.gz"
 [[XML2]]
 arch = "x86_64"
-git-tree-sha1 = "f7b1ebc2906be007a34da6cd0ec913c7245fcaca"
+git-tree-sha1 = "203f409c39f274bc501a40e6b50839a1b5942667"
 libc = "musl"
 os = "linux"
 
     [[XML2.download]]
-    sha256 = "33407fa12c8f43d767f0658ae07c0591aac89811d73885e472863c9a08b96314"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.x86_64-linux-musl.tar.gz"
+    sha256 = "506fcd79f1e7316a5c93628a40907fd8c33e332b0da74fbac81f054147554337"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.x86_64-linux-musl.tar.gz"
 [[XML2]]
 arch = "x86_64"
 git-tree-sha1 = "d10c5f167959af389b9f25569280a32d7ae0023e"
@@ -153,384 +153,384 @@ os = "freebsd"
 os_version = "14.1.0"
 
     [[XML2.download]]
-    sha256 = "bac4d3eac71146b7863f7ebd6a3768aaa410eed951465682fc2b8ec9fbc89e4f"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "94bf4beed754716ff9621c7eef3601c2b37f33131a486ea90b9e5b9e8fd21a67"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.x86_64-unknown-freebsd14.1.tar.gz"
 [[XML2]]
 arch = "x86_64"
-git-tree-sha1 = "6245f30f3e7eb94b20e705ca86ff2233af48cb91"
+git-tree-sha1 = "2c8c8e255b798d4f2fece4223c7e3730090aac94"
 libc = "msvcrt"
 os = "windows"
 
     [[XML2.download]]
-    sha256 = "61072eb15463b06a3b9ae7f60a7ec6ee40444913b4ae39b28582873618e84081"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2.v2.15.6.x86_64-w64-mingw32.tar.gz"
+    sha256 = "ca387092c794e942a9efbbbe7ad0e6bf470cc76032fe6ee919b63456e8015c93"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2.v2.15.7.x86_64-w64-mingw32.tar.gz"
 
 [[XML2-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "7eebbdc9879b2df6e7c2d410a37ec2076ec98ba0"
+git-tree-sha1 = "2913e61c760deb4d4705a8ef898b18014f900cf6"
 lazy = true
 os = "macos"
 os_version = "20.0.0"
 
     [[XML2-build_log.download]]
-    sha256 = "d3c07f4ef2b25017fa19ad2ed6f098e59e8544a6ae0e9db028c7ae23d74734ab"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.aarch64-apple-darwin20.tar.gz"
+    sha256 = "7ad70796339f83deaaa04c11e8f98d329e412e19549f9b0eb78ab837d976e30b"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.aarch64-apple-darwin20.tar.gz"
 [[XML2-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "48fa3645d4f02b0b9a64fc685cff9fa6e896eee0"
+git-tree-sha1 = "d1ee8bb4549384e048427836c2a4e195ee938e92"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "93d5ab45fdaf391c297ef9faac76e1f436c2e856171309d269ef07b83dab2555"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.aarch64-linux-gnu.tar.gz"
+    sha256 = "9c8253fa976be1bdf1f36a55f851e81eb08857f23a13b33488bf09847b4e2d4d"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.aarch64-linux-gnu.tar.gz"
 [[XML2-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "ab0cff15182719c2ec425d3dc2dbb1bd1d3c838d"
+git-tree-sha1 = "5e4cbf1684ec962cc23041a0c93d823ab75d0329"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "d41e8612ea2d7216692939c9947f6abf7834f07a19c4597c455a6aaa1c470bd5"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.aarch64-linux-musl.tar.gz"
+    sha256 = "f92f6bbbe638165efa5752d812406258bc46d3be6aafd89f705f59221af5927d"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.aarch64-linux-musl.tar.gz"
 [[XML2-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "6db28c1297a0a395c57027caf2c6ce5a9e6d93f6"
+git-tree-sha1 = "4e04282b88c26aabab0fb4ce910bb51162dbc809"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[XML2-build_log.download]]
-    sha256 = "70206af4c79e502886bb95c5000c6160570613f0fc798c53c75c182d7518ec9d"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "004b5014dfdc9a8bf556873bd31f50bbfc365d06f3a5faaa4ca0b3fb73ac52b5"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.aarch64-unknown-freebsd14.1.tar.gz"
 [[XML2-build_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "810e37e4835fd62bd62b0296a6f2f4f23fcf0d5a"
+git-tree-sha1 = "100a63214af13b78d8c04e817524be77de66ba69"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "51b1effacdf3cf8aaca185c4be50efb32fee7ccad95dc5fc41824e9da228cdef"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "cf2006c10a8fa7f801d95c60e103ab25c8f3580141a803638c1588690315461e"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.armv6l-linux-gnueabihf.tar.gz"
 [[XML2-build_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "fed1cb375fe6c2c573b23eace98a2ef93eb33423"
+git-tree-sha1 = "6f06dd62c49d3b6cddada5055eb05b7e597f35be"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "5c2cfe13827758fd85ac08a17b85df65bf4a82b51ab680159a714d5aa92fc816"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "5eee92694f3fc375858e801b160cf8686aa5399f1fe6e0957a5810545c1eeec8"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.armv6l-linux-musleabihf.tar.gz"
 [[XML2-build_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "ae35118f9b2c8a7de84b4ba6130dc943a0bdc97f"
+git-tree-sha1 = "0b33678603e777c2b68235964d0998f635df9d42"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "e7e671fdcb8cde138bf5303a824e29f9a28e84721f6adc229a8f3e53e65e5b6e"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "1f0c3044066d68bc5086d64aba687f8f4cc67b9c1feddd364f0224347690b021"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.armv7l-linux-gnueabihf.tar.gz"
 [[XML2-build_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "42b4240fa96e878edd8a4d1d385bbe618cebfa63"
+git-tree-sha1 = "d84f0215ea75555c8af318bf2a705643a7ba86df"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "fddb1a01f01cac0a38a2c003a9db9bad671b4039488be0802385b2e686eac7ae"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "e588e3e75db2df1632dd61d6d3c9cc514f58a49bca71cec1c0f321a2dd44401e"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.armv7l-linux-musleabihf.tar.gz"
 [[XML2-build_log]]
 arch = "i686"
-git-tree-sha1 = "c7afa1346e50627ce6f7a06d41451a302e4d9b37"
+git-tree-sha1 = "23b987d10372b3e0d6bc94088b089ab1ce8adf48"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "90589b87385dccc652327e1ceed32f71814006430d8997c4582152f2ba208f03"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.i686-linux-gnu.tar.gz"
+    sha256 = "9c04845ab79e9c315b06e8c0b2768b4ce3022b95f3ec68b024b38c1cd0ab4ae3"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.i686-linux-gnu.tar.gz"
 [[XML2-build_log]]
 arch = "i686"
-git-tree-sha1 = "2f80355da221aa43fd9a5e88513556d84ea5a954"
+git-tree-sha1 = "01b5808b532f73a1b199b6cfe7a367eac6b9e4b8"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "c5448c437945b0ef82548fd6f0511d42278ce504eb821bc99b1ca15fe1ad8753"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.i686-linux-musl.tar.gz"
+    sha256 = "7224d3caf3d02fe9bbeb4599d6f5039083aafd319f530af3a6a471180392d2f8"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.i686-linux-musl.tar.gz"
 [[XML2-build_log]]
 arch = "i686"
-git-tree-sha1 = "93ba97d0e371c3e05c3b5bd965f9480d8c1cb74f"
+git-tree-sha1 = "84c6b834a6eede41cabffa1b75c816ee495d1567"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[XML2-build_log.download]]
-    sha256 = "57dfd1f8eaba609b7bc55128dadf1f7fff13f4c27b3e59037617a7d753e57f95"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.i686-w64-mingw32.tar.gz"
+    sha256 = "60726f1d3f2202d12747a22c644a1659e0ea8c691e774593e1c9d6ea4735cb05"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.i686-w64-mingw32.tar.gz"
 [[XML2-build_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "99ac1bd32c2c5d6b351330db6b13ad350fc8401c"
+git-tree-sha1 = "86555a6b4e69eb9716b06a6f926c4b4d9f859a02"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "08bf5e8fd97a9dcf6cb66855a5e17e15fe86932c3ef953294e1ca8bc5163ef93"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "654957c27d24218934d561a7c0f4236f30c0effa13929f1f0f7c1ea47f9427c4"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.powerpc64le-linux-gnu.tar.gz"
 [[XML2-build_log]]
 arch = "riscv64"
-git-tree-sha1 = "be8e19738e613567c65abd2421746df1fecb8022"
+git-tree-sha1 = "b414c342022a789753a5620e9413b3a837ca4498"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "adce1a99d6b8dc46e79c7e391f06a06807309e1154c4788126bf080d94039d45"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.riscv64-linux-gnu.tar.gz"
+    sha256 = "78587e1066ec5aa8ea469c822f2e241e661aa87fbb54e0fb0a080ebcc465c566"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.riscv64-linux-gnu.tar.gz"
 [[XML2-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "97c616aad43276b55cb3ee6360383e26237abf9f"
+git-tree-sha1 = "3982cfafc9cacae7eb9be7ec716d8fd81218d143"
 lazy = true
 os = "macos"
-os_version = "20.0.0"
+os_version = "14.0.0"
 
     [[XML2-build_log.download]]
-    sha256 = "28b235fa9f10bc6e20a291a9cfe10bdf369ed4f49b024bc993fc5145072dc6fa"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.x86_64-apple-darwin20.tar.gz"
+    sha256 = "0c736789c32bd7f9a8ac3ee334a2e1b7963b2df3c22d436273072c2d0ef9f0bd"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.x86_64-apple-darwin14.tar.gz"
 [[XML2-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "fac6d5805676cc6c3bd1697711e8fb286e6e7dc5"
+git-tree-sha1 = "81012cef8ab4a75714668ec4979771f03c220a1f"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "6aeb2878222bc2daed6e197cc8f971ba9a2c4d8eaf315772508e2f3b2b1fe069"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.x86_64-linux-gnu.tar.gz"
+    sha256 = "da8fc3cee1f9875e4ae847d6810d2546f8da1a8de79ec4b892fb1af563eab8f6"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.x86_64-linux-gnu.tar.gz"
 [[XML2-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "a827a455a61d3fa81e254321a96b933c19ceb215"
+git-tree-sha1 = "054e61318e0d98bf8de52bda2de0df8d20507f74"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[XML2-build_log.download]]
-    sha256 = "dba43c3d4bb4b853843577b530cec2ba070d948697ac324363a7915e7e4989f4"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.x86_64-linux-musl.tar.gz"
+    sha256 = "ad38e8794f8918b3f856e8709f088dcdb7f1aa338474b38cc43e18419fbe547a"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.x86_64-linux-musl.tar.gz"
 [[XML2-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "dfbc9a1f3f35864cd5b2c414a81faf056f011aab"
+git-tree-sha1 = "793b537d04d8e1a5194e6a0b4bff561fcc004990"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[XML2-build_log.download]]
-    sha256 = "3e2c4a004f5d0388c603829d6301eeb737ead68d0e4cc3a4f4a4d2e12be0ab69"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "c000b058b9b9ab6906f0a6f138385a21889accf78f64f1a9b7f4ecdfb9567aa4"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.x86_64-unknown-freebsd14.1.tar.gz"
 [[XML2-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "b25fce5315552534c61f5fe23a8d74ea4b6f295d"
+git-tree-sha1 = "ed551676beb583158b90eb91cab2db0b7ac0d6b2"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[XML2-build_log.download]]
-    sha256 = "0a080147770c296ed32444272f58582e9d67dc70f3cd0a351a0f55ec18d78310"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-build_log.v2.15.6.x86_64-w64-mingw32.tar.gz"
+    sha256 = "326dc70d616093ef0c63e4b522343105823614acfa4b86e4b6d1596a93602987"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-build_log.v2.15.7.x86_64-w64-mingw32.tar.gz"
 
 [[XML2-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "8c03de9f7864c77f3ca28c902f8172053e6eee78"
+git-tree-sha1 = "b7e7d12d2ddccc02017c46c89fefb8e6876d143c"
 lazy = true
 os = "macos"
 os_version = "20.0.0"
 
     [[XML2-extract_log.download]]
-    sha256 = "113a0defa1444845bbc437d79966ff38be64829ee34636cc90673a6484cf3ede"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.aarch64-apple-darwin20.tar.gz"
+    sha256 = "f09145dc207603a6c097afa330d05dd112e431fcc27d551ef6ca523b45fdd44c"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.aarch64-apple-darwin20.tar.gz"
 [[XML2-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "c27838ef7fa4964cc6efb3b600430d4995176ca2"
+git-tree-sha1 = "108e27fa3b9fe75b70dba5447fbda525a983c449"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "6842fb58392873089c136d8ccceff631dbf5a23be177240f271e8a8c9196297b"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.aarch64-linux-gnu.tar.gz"
+    sha256 = "aef1c8f5b946c1f7e0627ff2d6c31d887405a5d03208b8ebdd9d20b0789e6f77"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.aarch64-linux-gnu.tar.gz"
 [[XML2-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "23c1528bb480c8ec6540bd8faef0d557417b97fd"
+git-tree-sha1 = "c600015ef6090912ac7bdad365c2bdf2b2c4affb"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "d330358d7f23d1f85623997059c7e3fcccc924dfe8ed2342a587798d18ea291d"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.aarch64-linux-musl.tar.gz"
+    sha256 = "e2395351d72d8555503b3696577bdad920a5f80281cb05ebb2da92c5562a7465"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.aarch64-linux-musl.tar.gz"
 [[XML2-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "d7370e194dff90b06583746c122153ebaa8e02c3"
+git-tree-sha1 = "39096ef9d7cb503a796f7c6c245bcd4b6e96aa8c"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[XML2-extract_log.download]]
-    sha256 = "e631e09a235c1e4efcc5962eb90c3a1c6a3f370fcb300100a0b5d9c70883606f"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "799c9f0b49261c8320a86de08348758661e6edff34ea53f888fc47e414fb5465"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.aarch64-unknown-freebsd14.1.tar.gz"
 [[XML2-extract_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "c77ac57c44dbc3a50db59cd242c1bfafb67c7fab"
+git-tree-sha1 = "a17ff725d3d4233d66a14a522b18244fa8c015ef"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "54d63f8b803867e11b105d48b86fe8b8e89cdcf2df1428c000d6beff4c568de1"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "eb9f03913bb3c82348c43b44bff0ed8667417eeccc11dffe396ed52b2d1b39e5"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.armv6l-linux-gnueabihf.tar.gz"
 [[XML2-extract_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "f61d4fa0fe1e1dfc0fe7df4e102ca422ae10d2c3"
+git-tree-sha1 = "327fc110f2befe4f68ad5dce3cbaa3a882a17a2e"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "f819f1466e5a5d76eda76b0f8bed04d5bdd27c832c145f488858f613940f6b16"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "7569e5585f3af7eab27e82da5dd01b4ddefe20fdc4976d92e2489f2b0cbfd888"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.armv6l-linux-musleabihf.tar.gz"
 [[XML2-extract_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "b1f76d06210cc264a5422c8d6d14bf6db0d4fd09"
+git-tree-sha1 = "a4ca74afa7dcaf36a024fe0c8228f4846fb088bd"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "f4d02cefd7b707e22c1677af7419688eeae686c529af2e98fbd06190babcc3e2"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "dcbcc5c208ec3fa168a7f06a0ab05a36924567de9ced6ab95fe44721a88fa41a"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.armv7l-linux-gnueabihf.tar.gz"
 [[XML2-extract_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "2d44e6f6ef02e7bffb54b345eca2a719bb43d87c"
+git-tree-sha1 = "61663ee8959fc48644819dfd9bc3c3b2ea1604f5"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "f98e05bb1a8de91ebc172bb4b06a12acfca20e1a599992f88f3d89d5ed7ac550"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "a58f7f0872b63d37cabc9290d3585a0f6fa5b53e666fc66cffdf88f0fb4acb69"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.armv7l-linux-musleabihf.tar.gz"
 [[XML2-extract_log]]
 arch = "i686"
-git-tree-sha1 = "4aa22638171491400c728da9e95b1bd4696a413a"
+git-tree-sha1 = "5e9d1d206efa7a5a978cdcedde6d8390401313c6"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "0b6d496b98f48c3b7a45e4f2c17f54b2c87fa56bea4fd05abfa667b0bb2952fd"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.i686-linux-gnu.tar.gz"
+    sha256 = "ff98beb9e45a3cd30fd24de1d9f920a593c7f7b566f66f0987029bb2407b250a"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.i686-linux-gnu.tar.gz"
 [[XML2-extract_log]]
 arch = "i686"
-git-tree-sha1 = "dbb4d18b2c69104b417c6de978bf0550a727e5c4"
+git-tree-sha1 = "e839cce1e585b6ffd48baccc841ac1c4007322e4"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "0d95f374df386c9f7fe035481491598e629499229ce8ea92c83be06e5b821996"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.i686-linux-musl.tar.gz"
+    sha256 = "2ea5fe0f0e34538f34f834eeb960f331b37f48d0bebe562d5fa1d8e50158f66b"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.i686-linux-musl.tar.gz"
 [[XML2-extract_log]]
 arch = "i686"
-git-tree-sha1 = "24f322ea755df4739fb32b5c7e8147c5f051ac4e"
+git-tree-sha1 = "4fec0454b9590452c98cba64219763e7e28458cb"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[XML2-extract_log.download]]
-    sha256 = "c0fce33a91d201c8d1353a603a7688160988d567e3164bbc947fee4f0043d253"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.i686-w64-mingw32.tar.gz"
+    sha256 = "264021a4c89fe4af2ee414b8f78f49220aee68f65d3de16be88d824748079839"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.i686-w64-mingw32.tar.gz"
 [[XML2-extract_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "fad7496b362bb30c0951dfc38a310c11b6b298cb"
+git-tree-sha1 = "6c861ada4a2fea07f347387ab9ca42f8ee59503f"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "1a45e45ad11e73372cd6d314686b8a9e52bcc9b8ed6202e3abd4c3198112094b"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "882e1afe81ca01f5c8d7faa595d9f301bf1853ec6ec88535c815c0e2c7e8dcec"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.powerpc64le-linux-gnu.tar.gz"
 [[XML2-extract_log]]
 arch = "riscv64"
-git-tree-sha1 = "42fb297e2606f6240ee660dfd5be30db1dcdc796"
+git-tree-sha1 = "e72277a0927a78a87411e291280516ae2e30fbbb"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "5e528fc745d17895e3a34c55c47500ec459518a30e0e277dc9ea3c812068e4de"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.riscv64-linux-gnu.tar.gz"
+    sha256 = "64080456b4f00a7a615807417239a742e559661faa674ee1f7f5c05a87292ce9"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.riscv64-linux-gnu.tar.gz"
 [[XML2-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "cdfaaf61f8f3612d59c08e15fa5db91eeab4fefa"
+git-tree-sha1 = "05130de0cfd4ee5f748701ae825d218080ced923"
 lazy = true
 os = "macos"
-os_version = "20.0.0"
+os_version = "14.0.0"
 
     [[XML2-extract_log.download]]
-    sha256 = "f8cdc579fbdb7a43f992d85adaaace6f9ac4eb8051ecfb5fd062f5241a89094e"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.x86_64-apple-darwin20.tar.gz"
+    sha256 = "3573ea2adbd628149cc8c77c80d5aac14f13305bce62b4a5f59747694b49dc0c"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.x86_64-apple-darwin14.tar.gz"
 [[XML2-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "a01c5d0e60e214b385c628e718c004566deeb4b8"
+git-tree-sha1 = "cbf430fbb68fb65fa3ec7ad5c75cf54171c71656"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "93000260768d225c36326df5af6bc3402f369b7b946109457e2867dc248d3c2e"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.x86_64-linux-gnu.tar.gz"
+    sha256 = "45b913437065e9dcf0274b43297600e9c14282c3bfaac6ba791be62dec7b3fad"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.x86_64-linux-gnu.tar.gz"
 [[XML2-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "ef63f3ac83e54b2c5874ea411d5d972efb1fe045"
+git-tree-sha1 = "ae580dd14e6222d40af0fef23c4515d38bdb004c"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[XML2-extract_log.download]]
-    sha256 = "1d60378d53e140c05231e076757496610e05acdffc0174cf271facc091a6a67e"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.x86_64-linux-musl.tar.gz"
+    sha256 = "00a024421e68a78d352d67671a7d9c7e6aa6d90e4f4be5bebeaf067b9a83f94e"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.x86_64-linux-musl.tar.gz"
 [[XML2-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "d03d75439b813e1aee02438c2ed53594eaf1e607"
+git-tree-sha1 = "33026018bd6048326e21c09669e95fcd546e2cd2"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[XML2-extract_log.download]]
-    sha256 = "6ab5574f4d3787296ef4ef281a9c294c3d2f8dd14334a90a66ee1bd70aae7d92"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "1246714d652919197d3d5f72039a428d2fd66851918388ee75b2fd526ff2a795"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.x86_64-unknown-freebsd14.1.tar.gz"
 [[XML2-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "fec67f31128d02dbaeffc43d6cf1bac8e0d35e6a"
+git-tree-sha1 = "02a45255f99860d042d0d5fdad1542bc4f9e353c"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[XML2-extract_log.download]]
-    sha256 = "10c286e26f698396439cdbb86ef762e0f2dff1d2f9177390fa9967b80e7eea2a"
-    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.6/XML2-extract_log.v2.15.6.x86_64-w64-mingw32.tar.gz"
+    sha256 = "4a0770301fcbfc7fff0d42c14ed86801d7b7fc3adc34aaabaa75b58eefdf20f2"
+    url = "https://github.com/JuliaBinaryWrappers/XML2_jll.jl/releases/download/XML2-v2.15.7/XML2-extract_log.v2.15.7.x86_64-w64-mingw32.tar.gz"
